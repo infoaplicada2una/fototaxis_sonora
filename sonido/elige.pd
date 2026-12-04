@@ -1,0 +1,17 @@
+#N canvas 0 50 500 420 12;
+#X text 20 10 elige: recibe una lista y devuelve UN elemento al azar (repetir un numero = mas probable);
+#X obj 20 60 inlet;
+#X obj 20 110 t b l l;
+#X obj 20 300 list store;
+#X obj 160 160 list length;
+#X obj 160 200 random 1;
+#X msg 20 250 get \$1;
+#X obj 20 350 outlet;
+#X connect 1 0 2 0;
+#X connect 2 2 3 1;
+#X connect 2 1 4 0;
+#X connect 4 0 5 1;
+#X connect 2 0 5 0;
+#X connect 5 0 6 0;
+#X connect 6 0 3 0;
+#X connect 3 0 7 0;
